@@ -4,7 +4,6 @@ Welcome to the HTMLearning wiki!
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>DA HTML BIBLE</title>
   </head>
   <body>
     <h1>D HMTL BIBLE.</h1>
