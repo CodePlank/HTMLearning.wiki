@@ -16,7 +16,7 @@ Welcome to the HTMLearning wiki!
       <li>TAGS (work in progress)</li>
       <li><a href="Relative URLs.html">Relative URLs</a></li>
       <li><a href="Otherlinks.html">"Other" links</li>
-      <li><a href="ImagesIntro.html">Images</li>
+      <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Introduction-to-images">Images</li>
       <li><a href="Tables.html">Tables</li>
       <li><a href="Forms.html">Forms</li>
     </ul>
