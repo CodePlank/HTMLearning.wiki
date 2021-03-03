@@ -34,13 +34,13 @@
           <li>maxlength is quite common for database where there is a size lkimit for example.</li>
           <li>size might be found in boomer code, but this type of things are now handled by CSS</li>
         </ul> </p>
-          <h3>EXAMPLE</h3>
-          <form class="field" action="index.html" method="get">
+            <h3>EXAMPLE</h3>
+            <form class="field" action="index.html" method="get">
             <p>Username :
             <input type="text" name="Username" value="what's your name?"></p>
           </form>
 
-        <h2>PASSWORD INPUT</h2>
+<h2>PASSWORD INPUT</h2>
         <p>In the same < input > element you can define the <b>type=password</b>. This will hide the characters on the screen, but should never be used for very sensitive info. You would need an SSL to secure such data.</p>
 
             <h3>EXAMPLE</h3>
