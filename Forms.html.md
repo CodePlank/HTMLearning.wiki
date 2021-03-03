@@ -44,7 +44,7 @@
 <h2>PASSWORD INPUT</h2>
         <p>In the same < input > element you can define the <b>type=password</b>. This will hide the characters on the screen, but should never be used for very sensitive info. You would need an SSL to secure such data.</p>
 
-<h3>EXAMPLE</h3>
+          <h3>EXAMPLE</h3>
           <form class="login" action="index.html" method="post">
           <p>Username :
           <input type="text" name="Login" value="Login" maxlength="15"></p>
@@ -54,7 +54,8 @@
 
 <h2>TEXT AREA</h2>
           <p>The <b>< textarea ></b> is not an empty element, therefore you need an opening and closing tags. Without any script, the user will have to delete what's inside the box manually.</p>
-          <h3>EXAMPLE</h3>
+
+<h3>EXAMPLE</h3>
           <form class="feedback" action="index.html" method="get">
           <p>What do you think of Yasuo players?</p>
           <textarea name="name" rows="4" cols="40">Tell us what you think...</textarea>
