@@ -2,7 +2,6 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Other types of links</title>
   </head>
   <body>
     <h1>Other types of links</h1>
