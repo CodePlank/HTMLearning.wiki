@@ -42,7 +42,7 @@
           <p>The <b>figure</b> element is made to associate an image and it's caption. Several images can be in the same figure as long as they share the same caption </p>
             <br>
               <figure>
-                <img src="Images\ElTruco.jpg" alt="el truco el bistuuuu" width="400" height="400">
+                <img src="https://pbs.twimg.com/profile_images/1178728823937847297/Vm3UKvoe.jpg" alt="el truco el bistuuuu" width="400" height="400">
                 <br>
                 <figcaption>El truco enjoys un cafe muy bueno.</figcaption>
               </figure>
