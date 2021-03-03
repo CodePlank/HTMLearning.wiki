@@ -35,7 +35,7 @@
           <li>size might be found in boomer code, but this type of things are now handled by CSS</li>
         </ul> </p>
         
-            <h3>EXAMPLE</h3>
+        <h3>EXAMPLE</h3>
           <form action="blabla.html" method="get">
             <p>Username :
             <input type="text" name="Username" value="what's your name?"></p>
