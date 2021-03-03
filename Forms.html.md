@@ -26,6 +26,7 @@
         </ul>
       </ul>
       <p>We also give as rule of thumb an <b>id</b> to forms, in order to enable scripts to do their job. (Check if a required field has a value for instance)</p>
+
         <h2>TEXT INPUT</h2>
         <p>The <b>< input ></b> element is used followed by several attributes that will dictate what kind of input you will get. Let's have a look at a few of these attributes :
         <ul>
