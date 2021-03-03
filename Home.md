@@ -14,7 +14,7 @@ Welcome to the HTMLearning wiki!
     <p><a href="http://htmlandcssbook.com" target="_blank">LINK OF THE BOOK USED</a>(Opens in a new tab)</p>
     <ul>
       <li>TAGS (work in progress)</li>
-      <li><a href="Relative URLs.html">Relative URLs</a></li>
+      <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Relative-URLs.html">Relative URLs</a></li>
       <li><a href="Otherlinks.html">"Other" links</li>
       <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Introduction-to-images">Images</li>
       <li><a href="Tables.html">Tables</li>
