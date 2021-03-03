@@ -36,7 +36,7 @@
         </ul> </p>
         
             <h3>EXAMPLE</h3>
-          <form class="field" action="index.html" method="get">
+          <form action="blabla.html" method="get">
             <p>Username :
             <input type="text" name="Username" value="what's your name?"></p>
           </form>
