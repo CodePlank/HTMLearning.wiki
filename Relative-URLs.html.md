@@ -2,7 +2,6 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Relative URLS</title>
   </head>
   <body>
     <h1>Relative URLS, How does it work?</h1>
