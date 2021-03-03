@@ -32,10 +32,10 @@
             <h4>Aligning horizontally :</h4>
           <p><img src="https://i.ytimg.com/vi/7XuMgEHi1MY/hqdefault.jpg" alt="Marex very Marexcursed" width="100" height="100" align="left">  the align="left" will align the image to the left ot the text (DUH)</p>
           <hr>
-          <p><img src="https://i.ytimg.com/vi/7XuMgEHi1MY/hqdefault.jpg" alt="Marex very Marexcursed" width="100" height="100" align="right"> Same shit for align="right", EZ.</p>
+          <p><img src="https://i.ytimg.com/vi/7XuMgEHi1MY/hqdefault.jpg" alt="Marex very Marexcursed" width="100" height="100" align="right"> Same thing for align="right", EZ.</p>
           <hr>
             <h4>Aligning images vertically :</h4>
-          <p><img src="https://i.ytimg.com/vi/7XuMgEHi1MY/hqdefault.jpg" alt="Marex very Marexcursed" width="200" height="200" align="top"> <b>top</b> will align <b>FIRST</b> line of surrounding text. not the rest : aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah BITCONNNNNNNNNNNNNNNNNNNNNNEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEECT</p>
+          <p><img src="https://i.ytimg.com/vi/7XuMgEHi1MY/hqdefault.jpg" alt="Marex very Marexcursed" width="200" height="200" align="top"> <b>top</b> will align <b>FIRST</b> line of surrounding text. not the rest : aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah heeeeeeeeeeeeeeeeeeeeeeeellllllllllllllllllllllllllppp</p>
           <p> <b>middle</b> will align it with the middle and <b>bottom</b> to the bottom. Anyway, this is bad practice now that CSS exists, it's just good to know</p>
           <hr>
         <h3>Figure and figcaption tags</h3>
