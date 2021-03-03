@@ -330,6 +330,6 @@ There is two ways to apply a label to a form control : </p>
 <br>
 <br>
 
-<a href="index.html">Back to index</a>
+<a href="https://github.com/CodePlank/HTMLearning/wiki">Back to index</a>
    </body>
  </html>
