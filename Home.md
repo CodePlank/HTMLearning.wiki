@@ -7,7 +7,7 @@ Welcome to the HTMLearning wiki!
   </head>
   <body>
     <h1>D HMTL BIBLE.</h1>
-      <h2>This is the summary of everything I've learned so far. I will always try to add more and more knowledge as I will use this to learn myself</h2>
+      <h2>This is the summary of everything I've learned so far. I will always try to add more and more knowledge as I will use this to learn myself.</h2>
       <br>
       <hr>
       <h3><u>Quick links</u></h3>
