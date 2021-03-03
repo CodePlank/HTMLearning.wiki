@@ -147,6 +147,6 @@
         <li>The border attribute was used to add... well a border. Followed by "=x" x being the width of the border in pixel.</li>
         <li>the bgcolor attribute was used to set the background color, and could be used for the whole table or individual cells.</li>
       </ul>
-        <a href="index.html">index</a>
+        <a href="https://github.com/CodePlank/HTMLearning/wiki">index</a>
   </body>
 </html>
