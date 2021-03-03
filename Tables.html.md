@@ -50,7 +50,7 @@
             <td>Fakeru</td>
           </tr>
         </table>
-      <h2>Spanning Columns</h2>
+      <h2>SPANNING COLUMNS</h2>
       <p>Sometimes you need the entries in a table to stretch access more than one column <br>
       The <b>< colspan ></b>can be attribute, used in a td or th element to indicate how many columns this cell should run accross. <br></p>
         <h3>Example</h3>
