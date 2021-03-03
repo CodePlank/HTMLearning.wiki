@@ -134,7 +134,7 @@
 
 <h3>EXAMPLE</h3>
 
-        <form action="index.html" method="post">
+<form action="index.html" method="post">
           <p>What FinalFantasy game(s) do you prefer?</p>
           <select name="FavouriteFF"size="4" multiple="multiple">
             <option value="FF7">FF7</option>
@@ -150,7 +150,7 @@
         <br>
         <b>type="file"</b> is the attribute you need to use. It creates a text input looking box followed by the famous browse button</p>
 
-          <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
           <form action="index.html" method="post">
             <p>Update your best bronze plays :</p>
             <input type="file" name="bronzeplay">
@@ -172,9 +172,9 @@
 
           You can use the <b>type="image"</b> to customise your submit button. The <b>"< img >" button and all the attribute we saw</b>
 
-            <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
 
-            <form action="index.html" method="post">
+<form action="index.html" method="post">
               <p>Are you cool ? Then click on the button</p>
               <br>
               <input type="image" <source src="Images/Iamcool.jpg" width="70" height="50" name="coolbutton" value="subscribed">
