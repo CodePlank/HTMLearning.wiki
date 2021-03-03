@@ -11,6 +11,6 @@
       <li>Link to a specific part of same page : <br> You first need to give an <b>ID</b> attribute to any element, example : <b>< h1 id="top" ></b><br>then use the "#" symbol in an anchor tag followed by the id attribute of the element required</li>
       </ul>
     </p>
-      <a href="index.html">Back to index</a>
+      <a href="https://github.com/CodePlank/HTMLearning/wiki">Back to index</a>
   </body>
 </html>
