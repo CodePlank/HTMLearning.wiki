@@ -44,7 +44,7 @@
 <h2>PASSWORD INPUT</h2>
         <p>In the same < input > element you can define the <b>type=password</b>. This will hide the characters on the screen, but should never be used for very sensitive info. You would need an SSL to secure such data.</p>
 
-            <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
           <form class="login" action="index.html" method="post">
           <p>Username :
           <input type="text" name="Login" value="Login" maxlength="15"></p>
@@ -60,7 +60,7 @@
           <textarea name="name" rows="4" cols="40">Tell us what you think...</textarea>
           </form>
 
-          <h2>RADIO BUTTON</h2>
+<h2>RADIO BUTTON</h2>
             <p>The input type radio is used when a choice has to be made between few options <b>type=radio</b></p>
             <ul>
               <li><b>name</b> should be the same for all the radio buttons as it is sent to the server along with the value they chose.</li>
@@ -93,7 +93,7 @@
             <li><b>checked</b> indicates what should be selected by default, if needed.</li>
           </ul></p>
 
-            <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
           <form class="streamer_opinion" action="index.html">
             <p>What do you think of el ElTruco ?
             <br>
@@ -162,7 +162,7 @@
 
         <p>As you can see in the example above, <b>type="submit"</b> is used to send a form to the server. It can use a name attribute, but doesn't really need one. The <b>value</b> attribute is important tho, as it will be what appears on the button. You can personalize the button with CSS, or using an image.</p>
 
-          <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
           <form action="index.html" method="post">
             <p>Subscribe to "how to create a submit button" :</p>
             <input type="submit" name="osef" value="Yes, please help.">
@@ -256,7 +256,7 @@
 <h2>FORM VALIDATION</h2>
                 <p><b>required="required"</b> in the input will make the form impossible to submit as long as this form control is not filled.</p>
 
-                  <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
 
                 <form action="index.html" method="post">
                   <label for="login">Username :</label>
@@ -275,7 +275,7 @@
 
                 <p>You can use <b>"type=date"</b> as an attribute to ask specifically for a date, doesn't work for all browsers, and will replace it by a text input if that's the case.</p>
 
-                  <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
 
                 <form action="index.html" method="post">
                   <p>When is your birthday ?</p>
@@ -285,11 +285,11 @@
                   <input type="submit" value="Submit">
                 </form>
 
-                <h2>EMAIL & URL INPUT</h2>
+<h2>EMAIL & URL INPUT</h2>
 
                 <p><b>type="email" and type="url"</b> are respectively used to ask for an email address and a URL.</p>
 
-                <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
 
                 <form action="index.html" method="post">
                   <p>Please enter your email address :</p>
@@ -303,14 +303,14 @@
                   <input type="submit"  value="Submit">
                 </form>
 
-                <h2>SEARCH INPUT</h2>
+<h2>SEARCH INPUT</h2>
 
                 <ul>
                   <li><b>type="search"</b> is used if you want to create a single line text box for search queries.</li>
                   <li><b>placeholder=(whatever you want)</b> will show grey text in the search box until it is clicked on.</li>
                 </ul>
 
-                <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
 
                   <form action="index.html">
                     <p>What are you looking for ?</p>
