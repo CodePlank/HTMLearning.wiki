@@ -2,7 +2,6 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Images</title>
   </head>
   <body>
     <h1>Introduction to images</h1>
