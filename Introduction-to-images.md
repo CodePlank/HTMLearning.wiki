@@ -17,16 +17,16 @@
         <h3>Examples and positioning</h3>
           <p>1. BEFORE A PARAGRAPH :<br>
           The paragraph will start on a new line after the image :</p>
-          <img src="Images\Marexcursed.jpg" alt="Marex very Marexcursed" width="100" height="100">
+          <img src="https://www.dropbox.com/s/s1nmteku6yx8tn9/Marexcursed.jpg?dl=0" alt="Marex very Marexcursed" width="100" height="100">
           <p>This pictures is Omega cursed</p>
           <hr />
           <p>2. INSIDE THE START OF A PARAGRAPH :<br>
           The first row of text will align with the bottom of the image :</p>
-          <p><img src="Images\Marexcursed.jpg" alt="Marex very Marexcursed" width="100" height="100"> But for real this is very cursed like wtf</p>
+          <p><img src="https://www.dropbox.com/s/s1nmteku6yx8tn9/Marexcursed.jpg?dl=0" alt="Marex very Marexcursed" width="100" height="100"> But for real this is very cursed like wtf</p>
           <hr>
           <p>3. IN THE MIDDLE OF A PARAGRAPH :<br>
           The image is placed between the words :</p>
-          <p>aaaaaaaaaaaaaaaaaaa<img src="Images\Marexcursed.jpg" alt="Marex very Marexcursed" width="100" height="100">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah</p>
+          <p>aaaaaaaaaaaaaaaaaaa<img src="https://www.dropbox.com/s/s1nmteku6yx8tn9/Marexcursed.jpg?dl=0" alt="Marex very Marexcursed" width="100" height="100">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah</p>
         <h3>Aligning images (OLD CODE):</h3>
           <p>Disclaimer : this isn't code that is being used nowadays, however, you might find it in previous works.</p>
             <h4>Aligning horizontally :</h4>
