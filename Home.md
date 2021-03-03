@@ -17,7 +17,7 @@ Welcome to the HTMLearning wiki!
       <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Relative-URLs.html">Relative URLs</a></li>
       <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Other-links">"Other" links</li>
       <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Introduction-to-images">Images</li>
-      <li><a href="Tables.html">Tables</li>
+      <li><a href="https://github.com/CodePlank/HTMLearning/wiki/Tables.html">Tables</li>
       <li><a href="Forms.html">Forms</li>
     </ul>
       </body>
