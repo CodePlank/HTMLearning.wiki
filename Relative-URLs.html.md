@@ -17,6 +17,6 @@
 <br>
 The index link at the end of each pages is an example of what can a Relative URL be/do.</p>
 <br>
-      <a href="index.html">Back to index</a>
+      <a href="https://github.com/CodePlank/HTMLearning/wiki">Back to index</a>
   </body>
 </html>
