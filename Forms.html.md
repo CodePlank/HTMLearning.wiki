@@ -44,7 +44,7 @@
 <h2>PASSWORD INPUT</h2>
         <p>In the same < input > element you can define the <b>type=password</b>. This will hide the characters on the screen, but should never be used for very sensitive info. You would need an SSL to secure such data.</p>
 
-            <h3>EXAMPLE</h3>
+<h3>EXAMPLE</h3>
           <form class="login" action="index.html" method="post">
           <p>Username :
           <input type="text" name="Login" value="Login" maxlength="15"></p>
@@ -52,7 +52,7 @@
           <input type="password" name="Password" maxlength="15"></p>
           </form>
 
-        <h2>TEXT AREA</h2>
+<h2>TEXT AREA</h2>
           <p>The <b>< textarea ></b> is not an empty element, therefore you need an opening and closing tags. Without any script, the user will have to delete what's inside the box manually.</p>
           <h3>EXAMPLE</h3>
           <form class="feedback" action="index.html" method="get">
@@ -60,7 +60,7 @@
           <textarea name="name" rows="4" cols="40">Tell us what you think...</textarea>
           </form>
 
-          <h2>RADIO BUTTON</h2>
+<h2>RADIO BUTTON</h2>
             <p>The input type radio is used when a choice has to be made between few options <b>type=radio</b></p>
             <ul>
               <li><b>name</b> should be the same for all the radio buttons as it is sent to the server along with the value they chose.</li>
