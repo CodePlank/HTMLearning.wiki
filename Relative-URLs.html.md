@@ -15,8 +15,8 @@
         <li>Parent folder : use <q cite="../"></q> to indicate the folder above the current one</li>
         <li>Grandparent folder : same process</li></ul>
 <br>
-The index link at the end of each pages is an example of what can a Relative URL be/do.
-      </p>
+The index link at the end of each pages is an example of what can a Relative URL be/do.</p>
+<br>
       <a href="index.html">Back to index</a>
   </body>
 </html>
