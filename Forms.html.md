@@ -56,6 +56,7 @@
           <p>The <b>< textarea ></b> is not an empty element, therefore you need an opening and closing tags. Without any script, the user will have to delete what's inside the box manually.</p>
 
 <h3>EXAMPLE</h3>
+
           <form class="feedback" action="index.html" method="get">
           <p>What do you think of Yasuo players?</p>
           <textarea name="name" rows="4" cols="40">Tell us what you think...</textarea>
@@ -68,7 +69,7 @@
               <li><b>value</b> is what is sent to the server depending on which option is used </li>
               <li><b>checked</b> indicates what should be selected "by default" when the page is opened</li>
             </ul>
-            <p>Careful, never use radio buttons is the option should be unselected or empty by the user.</p>
+            <p>Careful, never use radio buttons if the option should be unselected or empty by the user.</p>
 
               <h3>EXAMPLE</h3>
             <form class="position" action="index.html">
