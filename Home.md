@@ -7,11 +7,11 @@ Welcome to the HTMLearning wiki!
     <title>DA HTML BIBLE</title>
   </head>
   <body>
-    <h1>D HMTL BIBLE, by D CANE. Welcome to my Ted Talk.</h1>
-      <h2>This is the summary of everything I've learned so far GG WP POGGERINO XD</h2>
+    <h1>D HMTL BIBLE.</h1>
+      <h2>This is the summary of everything I've learned so far. I will always try to add more and more knowledge as I will use this to learn myself</h2>
       <br>
       <hr>
-      <h3><u>CLICK ON ONE OF THE LINKS NOOB</u></h3>
+      <h3><u>Quick links</u></h3>
     <p><a href="http://htmlandcssbook.com" target="_blank">LINK OF THE BOOK USED</a>(Opens in a new tab)</p>
     <ul>
       <li>TAGS (work in progress)</li>
