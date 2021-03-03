@@ -46,6 +46,8 @@
                 <br>
                 <figcaption>El truco enjoys un cafe muy bueno.</figcaption>
               </figure>
+<br>
+<br>
 <a href="index.html">Back to index</a>
   </body>
 </html>
