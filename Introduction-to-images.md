@@ -48,6 +48,6 @@
               </figure>
 <br>
 <br>
-<a href="index.html">Back to index</a>
+<a href="https://github.com/CodePlank/HTMLearning/wiki">Back to index</a>
   </body>
 </html>
